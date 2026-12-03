@@ -1,6 +1,6 @@
 # 03 - DDoS Response
 
-This project documents the incident response process for a **Distributed Denial of Service (DDoS) attack** at TechCrush Technologies Ltd.
+This project documents the incident response process for a **Distributed Denial of Service (DDoS) attack** at BiBi Technologies Ltd.
 
 The playbook focuses on detecting extreme traffic spikes, identifying malicious UDP/11211 traffic, redirecting traffic to a dedicated cloud scrubbing partner, filtering malicious traffic, restoring application availability, and monitoring the environment after recovery.
 
@@ -29,7 +29,7 @@ To provide TechCrush with a structured process for detecting, containing, mitiga
 
 # Incident Scenario
 
-The documented DDoS scenario involves a **botnet mass amplification attack** targeting TechCrush edge routers.
+The documented DDoS scenario involves a **botnet mass amplification attack** targeting BiBi edge routers.
 
 The attack causes:
 
@@ -193,7 +193,7 @@ The attack is therefore treated as an active network availability emergency requ
 
 # 02 - Containment
 
-The primary objective of containment is to prevent the malicious traffic from overwhelming TechCrush's edge infrastructure.
+The primary objective of containment is to prevent the malicious traffic from overwhelming BiBi's edge infrastructure.
 
 ## Containment Actions
 
@@ -239,7 +239,7 @@ Filter Traffic        Local Firewall
 
 # BGP Traffic Redirection
 
-The Network Lead changes BGP routing paths to divert incoming traffic streams away from the affected TechCrush edge infrastructure.
+The Network Lead changes BGP routing paths to divert incoming traffic streams away from the affected BiBi edge infrastructure.
 
 The redirected traffic is then sent to the infrastructure of a third-party cloud scrubbing partner.
 
@@ -260,7 +260,7 @@ The documented containment verdict states that malicious traffic was successfull
 
 # 03 - Eradication and Sanitization
 
-The eradication stage focuses on removing malicious DDoS traffic before it reaches TechCrush's internal processing layers.
+The eradication stage focuses on removing malicious DDoS traffic before it reaches BiBi's internal processing layers.
 
 ## Eradication Actions
 
@@ -295,7 +295,7 @@ TechCrush Servers          ISP Drops Traffic
 
 The cloud scrubbing tier filters malicious UDP/11211 packet streams.
 
-Clean and validated web traffic requests are then safely passed back to TechCrush servers.
+Clean and validated web traffic requests are then safely passed back to BiBi servers.
 
 # ISP Filtering
 
@@ -497,7 +497,7 @@ These DDoS-specific metrics are defined in the Incident Response Playbook.
 * [ ] Redirect traffic to the cloud scrubbing partner.
 * [ ] Activate local firewall rate limiting.
 * [ ] Protect remaining network resources.
-* [ ] Confirm malicious traffic is no longer overwhelming TechCrush edge infrastructure.
+* [ ] Confirm malicious traffic is no longer overwhelming BiBi edge infrastructure.
 
 ## Eradication
 
@@ -699,7 +699,7 @@ Post-Incident Review
 
 # Conclusion
 
-The **DDoS Response** project provides TechCrush with a structured operational procedure for responding to a volumetric DDoS attack.
+The **DDoS Response** project provides BiBi with a structured operational procedure for responding to a volumetric DDoS attack.
 
 The response begins by monitoring external network traffic and identifying abnormal traffic volumes. When traffic exceeds the documented threshold and application resources become exhausted, the incident is escalated as a network outage emergency.
 
@@ -711,8 +711,6 @@ The incident concludes with a formal Post-Incident Review to evaluate response p
 
 # References
 
-* TechCrush Incident Response Playbook.
-* TechCrush Tutorial Videos and Documents - 2026.
 * NIST Computer Security Incident Handling Guide (Special Publication 800-61 Revision 2).
 * Akamai Prolexic / Cloudflare Post-Incident Review: The 2018 Memcached DDoS Amplification Vector.
 
@@ -730,7 +728,7 @@ The Incident Response Playbook lists these references for the incident-response 
 
 ---
 
-**Project:** TechCrush Cybersecurity Capstone Project
+**Project:** DDoS Response
 **Module:** 02 — Incident Response
 **Task:** 03 — DDoS Response
 **Incident Type:** Distributed Denial of Service (DDoS)
