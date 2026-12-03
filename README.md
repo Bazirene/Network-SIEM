@@ -1,16 +1,12 @@
-TechCrush Cybersecurity Capstone
-
-A collection of practical cybersecurity projects completed as part of the TechCrush Cybersecurity Program.
-
 This repository documents hands-on work across network security, incident response, data protection, network traffic analysis, SIEM deployment, endpoint monitoring, attack simulation, and security event detection.
 
-The capstone projects were completed using a combination of security tools, network simulators, virtual machines, command-line utilities, and security monitoring platforms.
+The projects were completed using a combination of security tools, network simulators, virtual machines, command-line utilities, and security monitoring platforms.
 
 ---
 
 📁 Repository Structure
 
-techcrush-cybersecurity-capstone/
+cybersecurity-capstone/
 │
 ├── .gitignore
 ├── README.md
@@ -177,9 +173,9 @@ Where applicable, network packet captures, screenshots, diagrams and other suppo
 
 ---
 
-🎯 Capstone Objective
+🎯 Project Objective
 
-The objective of this capstone was to apply cybersecurity concepts in practical environments rather than relying solely on theoretical knowledge.
+The objective of this project was to apply cybersecurity concepts in practical environments rather than relying solely on theoretical knowledge.
 
 The projects provided hands-on exposure to different areas of cybersecurity, from designing and securing networks to analyzing traffic, responding to security incidents and monitoring endpoints through a SIEM.
 
@@ -197,12 +193,11 @@ The techniques demonstrated should only be performed against systems and network
 
 Bazunu Ovierheya Omonefe Irene
 
-Cybersecurity Student | Aspiring Cybersecurity Professional
+Cybersecurity Analyst
 
-TechCrush Cybersecurity Program
 
 ---
 
 📚 Program
 
-This repository represents practical work completed during the TechCrush Cybersecurity Program and serves as a portfolio of cybersecurity projects, technical documentation and hands-on laboratory experience.
+This repository represents practical work completed and serves as a portfolio of cybersecurity projects, technical documentation and hands-on laboratory experience.
