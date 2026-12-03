@@ -1,6 +1,6 @@
 # 02 - Ransomware Response
 
-This project documents the incident response process for a **ransomware attack** at TechCrush Technologies Ltd.
+This project documents the incident response process for a **ransomware attack** at BiBi Technologies Ltd.
 
 The playbook focuses on detecting ransomware activity, identifying the initial infected endpoint, containing the malware before further encryption occurs, removing the threat, restoring systems from verified backups, and completing a Post-Incident Review.
 
@@ -706,7 +706,7 @@ The intended outcome is to:
 
 # Conclusion
 
-The **Ransomware Response** project provides TechCrush with a structured operational procedure for responding to a ransomware attack.
+The **Ransomware Response** project provides BiBi with a structured operational procedure for responding to a ransomware attack.
 
 The response begins with EDR-based detection and identification of the initial infected endpoint. The technical team then investigates firewall activity and network segmentation to determine the scope of the incident.
 
@@ -718,7 +718,6 @@ The overall process is designed to minimize ransomware impact, protect recovery 
 
 # References
 
-* TechCrush Incident Response Playbook.
 * NIST SP 800-61 Rev. 2 — Computer Security Incident Handling Guide.
 * Federal Bureau of Investigation (FBI) / CISA Joint Technical Advisory — DarkSide Ransomware Tactics.
 
@@ -734,7 +733,7 @@ The overall process is designed to minimize ransomware impact, protect recovery 
 
 ---
 
-**Project:** TechCrush Cybersecurity Capstone Project
+**Project:** Ransomeware Response
 **Module:** 02 — Incident Response
 **Task:** 02 — Ransomware Response
 **Incident Type:** Ransomware Attack
