@@ -1,6 +1,6 @@
 # 05 - Incident Response Metrics
 
-This project defines the key metrics used by TechCrush Technologies Ltd. to measure the effectiveness, speed, and impact of cybersecurity incident response activities.
+This project defines the key metrics used by BiBi Technologies Ltd. to measure the effectiveness, speed, and impact of cybersecurity incident response activities.
 
 The metrics provide measurable targets for detecting, containing, escalating, and recovering from security incidents.
 
@@ -16,7 +16,7 @@ These measurements help the security team evaluate incident-response performance
 
 ## Aim
 
-To establish measurable incident-response targets that allow TechCrush to evaluate the effectiveness and speed of its cybersecurity response.
+To establish measurable incident-response targets that allow BiBi to evaluate the effectiveness and speed of its cybersecurity response.
 
 ## Objectives
 
