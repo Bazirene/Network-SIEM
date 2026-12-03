@@ -497,10 +497,9 @@ Recommended evidence for this directory includes:
 
 # References
 
-* TechCrush Tutorial Videos and Manuals (2026)
 * Cisco CCNA Routing and Switching Handbook — Local VLAN segmentation policies
 
-The above references are those documented in the original project report.
+The above references is documented in the original project report.
 
 ---
 
