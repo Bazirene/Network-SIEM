@@ -23,7 +23,7 @@ Confirm that the SSH service is running correctly.
 
 The lab was designed as a controlled environment for cybersecurity testing without interacting with unauthorized external systems.
 
-Lab Architecture
+## Lab Architecture
 
 The virtual laboratory consists of two primary machines:
 
@@ -49,7 +49,8 @@ Both machines were configured with:
 NAT for internet access.
 Host-Only Adapter for isolated communication between the laboratory machines.
 Virtual Machines
-Ubuntu Target
+
+1. Ubuntu Target
 
 Ubuntu functions as the target/server system in the security laboratory.
 
@@ -63,7 +64,7 @@ TCP Port 22
 
 The Ubuntu machine was configured to provide SSH access for the Kali Linux workstation.
 
-Kali Linux Workstation
+2. Kali Linux Workstation
 
 Kali Linux functions as the security workstation used to communicate with and test the Ubuntu target.
 
@@ -74,7 +75,7 @@ Host-Only IP Address
 
 Kali Linux was used for connectivity testing and secure remote access to the Ubuntu system.
 
-Network Configuration
+## Network Configuration
 
 The virtual machines were configured with two network interfaces.
 
@@ -443,23 +444,22 @@ Successful SSH remote access.
 This laboratory provides the foundation for the next network-security practical, Network Reconnaissance, where the Ubuntu system can be assessed within the authorized lab environment.
 
 Tools and Technologies
-Oracle VirtualBox — Virtualization platform
-Kali Linux — Security testing workstation
-Ubuntu Linux — Target/server system
-OpenSSH — Secure remote access
-UFW — Ubuntu firewall
-ICMP/Ping — Network connectivity testing
-NAT — Internet connectivity
-Host-Only Networking — Isolated laboratory communication
-References
+1. Oracle VirtualBox — Virtualization platform
+3. 2. Kali Linux — Security testing workstation
+4. Ubuntu Linux — Target/server system
+5. OpenSSH — Secure remote access
+6. UFW — Ubuntu firewall
+7. ICMP/Ping — Network connectivity testing
+8. NAT — Internet connectivity
+9. Host-Only Networking — Isolated laboratory communication
+    
+##References
 
 The original project documentation references:
 
-TechCrush Tutorial Videos and Manuals (2026)
-TechCrush Lab Installation Guidelines (June/July 2026)
-Oracle VirtualBox Network Adapter User Guide
-Debian GNU/Linux Administrative Handbooks
-OpenSSH Protocol Specifications
+> Oracle VirtualBox Network Adapter User Guide
+> Debian GNU/Linux Administrative Handbooks
+> OpenSSH Protocol Specifications
 
 These references are documented in the project report for the Virtual Machine Security Lab.
 
@@ -472,7 +472,7 @@ Related Tasks
 ../06-secure-file-transfer/ — Secure File Transfer
 ../07-secure-traffic-monitoring/ — Secure Traffic Monitoring
 
-Project: TechCrush Cybersecurity Capstone Project
+Project:Virtual Machine Security
 Module: 01 — Network Security
 Task: 02 — Virtual Machine Security Lab
 Environment: Oracle VirtualBox, Kali Linux, Ubuntu Linux
