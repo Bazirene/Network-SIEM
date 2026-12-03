@@ -6,7 +6,8 @@ The projects were completed using a combination of security tools, network simul
 
 📁 Repository Structure
 
-cybersecurity-capstone/
+cybersecurity-capstone
+/
 │
 ├── .gitignore
 ├── README.md
@@ -197,7 +198,5 @@ Cybersecurity Analyst
 
 
 ---
-
-📚 Program
 
 This repository represents practical work completed and serves as a portfolio of cybersecurity projects, technical documentation and hands-on laboratory experience.
