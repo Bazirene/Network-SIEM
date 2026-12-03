@@ -1,6 +1,6 @@
 # 02 - Incident Response
 
-This project develops an operational **Incident Response Playbook** for TechCrush Technologies Ltd. The playbook provides a standardized framework for identifying, containing, eradicating, and recovering from critical cybersecurity incidents.
+This project develops an operational **Incident Response Playbook** for BiBi Technologies Ltd. The playbook provides a standardized framework for identifying, containing, eradicating, and recovering from critical cybersecurity incidents.
 
 The project focuses on three major incident scenarios:
 
@@ -14,7 +14,7 @@ It also defines incident-response roles and responsibilities, response metrics, 
 
 ## Aim
 
-To provide the TechCrush IT security team with a standardized, structured framework to manage and respond to active security threats.
+To provide the BiBi IT security team with a standardized, structured framework to manage and respond to active security threats.
 
 ## Objectives
 
@@ -224,7 +224,7 @@ The phishing and social-engineering scenario involves:
 * Compromised user accounts.
 * Unauthorized access to internal administrative tools.
 
-The incident begins with an attacker targeting TechCrush users through a helpdesk voice-spoofing campaign.
+The incident begins with an attacker targeting BiBi users through a helpdesk voice-spoofing campaign.
 
 ## Detection
 
@@ -437,14 +437,14 @@ The documented actions are:
 * Redirect inbound traffic to a third-party cloud scrubbing partner.
 * Activate rate-limiting rules on local firewalls.
 
-The containment verdict is that malicious traffic is redirected away from TechCrush edge infrastructure.
+The containment verdict is that malicious traffic is redirected away from BiBi edge infrastructure.
 
 ## Eradication
 
 The eradication stage includes:
 
 * Filtering malicious UDP/11211 packet streams.
-* Passing clean, validated web requests back to TechCrush.
+* Passing clean, validated web requests back to BiBi.
 * Having the ISP drop malicious traffic at external internet-exchange boundaries.
 
 The objective is to remove the attack traffic before it reaches internal processing layers.
@@ -826,7 +826,7 @@ The project demonstrates the importance of:
 
 # Project Outcome
 
-The Incident Response Playbook provides TechCrush with a structured approach for responding to three major cybersecurity threats:
+The Incident Response Playbook provides BiBi with a structured approach for responding to three major cybersecurity threats:
 
 ```text
 Phishing / Social Engineering
@@ -844,7 +844,7 @@ The project's conclusion emphasizes that faster incident response depends heavil
 
 # Conclusion
 
-This project developed a standardized Incident Response Playbook for TechCrush Technologies Ltd.
+This project developed a standardized Incident Response Playbook for BiBi Technologies Ltd.
 
 The framework follows the NIST SP 800-61 Rev. 2 incident-management lifecycle:
 
@@ -872,11 +872,10 @@ The overall objective is to minimize incident damage, accelerate response, resto
 
 # References
 
-1. TechCrush Tutorial Videos and Documents — 2026.
-2. NIST Computer Security Incident Handling Guide, Special Publication 800-61 Revision 2.
-3. New York State Department of Financial Services (NYDFS) Investigation Report — The 2020 Twitter Security Incident.
-4. Federal Bureau of Investigation (FBI) / CISA Joint Technical Advisory — DarkSide Ransomware Tactics.
-5. Akamai Prolexic / Cloudflare Post-Incident Review — The 2018 Memcached DDoS Amplification Vector.
+1. NIST Computer Security Incident Handling Guide, Special Publication 800-61 Revision 2.
+2. New York State Department of Financial Services (NYDFS) Investigation Report — The 2020 Twitter Security Incident.
+3. Federal Bureau of Investigation (FBI) / CISA Joint Technical Advisory — DarkSide Ransomware Tactics.
+4. Akamai Prolexic / Cloudflare Post-Incident Review — The 2018 Memcached DDoS Amplification Vector.
 
 These references are listed in the Incident Response Playbook report.
 
@@ -893,9 +892,9 @@ These references are listed in the Incident Response Playbook report.
 
 ---
 
-**Project:** TechCrush Cybersecurity Capstone Project
+**Project:** BiBi Cybersecurity Project
 **Module:** 02 — Incident Response
-**Organization:** TechCrush Technologies Ltd.
+**Organization:** BiBi Technologies Ltd.
 **Framework:** NIST SP 800-61 Rev. 2
 **Primary Scenarios:** Phishing & Social Engineering, Ransomware, DDoS
 **Core Functions:** Detection, Containment, Eradication, Recovery, Post-Incident Review
