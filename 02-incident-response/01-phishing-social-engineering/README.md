@@ -1,6 +1,6 @@
 # 01 - Phishing and Social Engineering
 
-This project documents the incident response process for phishing and social engineering attacks at TechCrush Technologies Ltd.
+This project documents the incident response process for phishing and social engineering attacks.
 
 The playbook focuses on attacks involving fake emails, malicious links, helpdesk impersonation, MFA push attacks, and other techniques designed to steal employee credentials or gain unauthorized access to internal systems.
 
@@ -177,7 +177,7 @@ This establishes the incident as a confirmed security event requiring immediate 
 
 # 02 - Containment
 
-The containment objective is to stop the attacker's active access and prevent further movement within the TechCrush environment.
+The containment objective is to stop the attacker's active access and prevent further movement within the environment.
 
 ## Containment Actions
 
@@ -217,7 +217,7 @@ The containment stage is considered successful when:
 * The attacker session has been terminated.
 * Compromised access has been restricted.
 * Administrative access is protected.
-* The attacker can no longer continue lateral movement within the TechCrush environment.
+* The attacker can no longer continue lateral movement within the environment.
 
 # 03 - Eradication
 
@@ -576,7 +576,6 @@ The process concludes with a formal Post-Incident Review to identify root causes
 
 # References
 
-* TechCrush Incident Response Playbook.
 * NIST SP 800-61 Rev. 2 — Computer Security Incident Handling Guide.
 
 # Related Tasks
@@ -591,7 +590,7 @@ The process concludes with a formal Post-Incident Review to identify root causes
 
 ---
 
-**Project:** TechCrush Cybersecurity Capstone Project
+**Project:** Phising Social Engineering
 **Module:** 02 — Incident Response
 **Task:** 01 — Phishing & Social Engineering
 **Incident Type:** Identity Theft / Social Engineering
