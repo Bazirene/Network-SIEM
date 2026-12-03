@@ -1,6 +1,6 @@
 # 06 - Post-Incident Review
 
-This project documents the **Post-Incident Review (PIR)** process used by TechCrush Technologies Ltd. after a cybersecurity incident has been contained, eradicated, and recovered.
+This project documents the **Post-Incident Review (PIR)** process used by BiBi Technologies Ltd. after a cybersecurity incident has been contained, eradicated, and recovered.
 
 The purpose of the Post-Incident Review is to understand what happened, evaluate the effectiveness of the incident response, identify weaknesses, document lessons learned, and define corrective actions that can prevent similar incidents from occurring again.
 
@@ -10,7 +10,7 @@ The Incident Response Playbook identifies Post-Incident Activity as the final ph
 
 ## Aim
 
-To establish a structured process for reviewing completed cybersecurity incidents and improving TechCrush's future incident-response capabilities.
+To establish a structured process for reviewing completed cybersecurity incidents and improving BiBi's future incident-response capabilities.
 
 ## Objectives
 
