@@ -517,7 +517,7 @@ This practical forms the first task in the **Network Security** module.
 
 ---
 
-**Project:** TechCrush Cybersecurity Capstone Project
+**Project:** VLAN Network Design
 **Module:** 01 — Network Security
 **Task:** 01 — VLAN Network Design
 **Environment:** Cisco Packet Tracer
