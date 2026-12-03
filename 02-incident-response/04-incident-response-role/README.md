@@ -1,6 +1,6 @@
 # 04 - Incident Response Roles
 
-This project defines the operational roles and responsibilities required to coordinate an effective cybersecurity incident response at **TechCrush Technologies Ltd.**
+This project defines the operational roles and responsibilities required to coordinate an effective cybersecurity incident response at **BiBi Technologies Ltd.**
 
 A successful incident response depends on clearly assigned responsibilities, effective communication, and coordinated decision-making. This project establishes the primary roles involved in detecting, containing, eradicating, and recovering from security incidents.
 
