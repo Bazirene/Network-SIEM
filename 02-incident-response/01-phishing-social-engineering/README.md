@@ -46,7 +46,7 @@ To establish a structured response process for phishing and social engineering i
 
 # Incident Scenario
 
-The phishing and social engineering scenario involves an attacker targeting TechCrush employees through social engineering techniques.
+The phishing and social engineering scenario involves an attacker targeting employees through social engineering techniques.
 
 The documented indicators include:
 
